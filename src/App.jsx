@@ -43,7 +43,7 @@ export default function App() {
       <div className="min-h-screen bg-[#f6f7f9] text-gray-900 flex flex-col justify-center items-center p-6 font-sans">
         <div className="max-w-sm w-full space-y-6 text-center">
           <img
-            src="/avatar.jpg"
+            src="/IMG_9242.PNG"
             alt="Avatar HJ"
             className="w-20 h-20 rounded-full object-cover border-2 border-blue-700 mx-auto shadow-md"
           />
@@ -96,7 +96,7 @@ export default function App() {
       <div className="min-h-screen bg-[#f6f7f9] text-gray-900 flex flex-col justify-center items-center p-6 font-sans">
         <div className="max-w-sm w-full space-y-6 text-center">
           <img
-            src="/avatar.jpg"
+            src="/IMG_9242.PNG"
             alt="Avatar HJ"
             className="w-16 h-16 rounded-full object-cover border-2 border-blue-700 mx-auto"
           />
@@ -201,7 +201,7 @@ export default function App() {
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-3">
             <img
-              src="/avatar.jpg"
+              src="/IMG_9242.PNG"
               alt={nomeIA}
               className="w-12 h-12 rounded-full object-cover border-2 border-blue-700 shadow-sm"
             />
